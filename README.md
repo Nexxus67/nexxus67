@@ -1,4 +1,4 @@
-![gotr00t0da's GitHub stats](https://github-readme-stats.vercel.app/api?username=nexxus67&show_icons=true&theme=radical)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=nexxus67)](https://github.com/stats-organization/github-stats-extended)
 
 ---
 
