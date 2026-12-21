@@ -25,13 +25,16 @@ Hey, welcome to my corner of the net 👋 I'm an ethical hacker and a programmer
 
 | Project | What it is |
 |---|---|
-| [**codebubble**](https://github.com/Nexxus67/codebubble) | Select code in your IDE and a speech bubble explains it. *(Swift)* |
-| [**rust-dns-server**](https://github.com/Nexxus67/rust-dns-server) | DNS resolver with DNS-over-TLS support. *(Rust)* |
+| [**agentsweep**](https://github.com/Nexxus67/agentsweep) | Finds and kills orphaned processes left behind by AI coding agents on macOS. Dry run by default. *(Go)* |
+| [**lichess-presence**](https://github.com/Nexxus67/lichess-presence) | Lichess activity as Discord Rich Presence on macOS (Safari, Brave, Firefox). *(Python)* |
 | [**CVE-2026-123633-PoC**](https://github.com/Nexxus67/CVE-2026-123633-PoC) | Reproducible NGINX HTTP/2 use-after-free PoC, with ASan and patched-version regression tests. *(Python)* |
+| [**cve-2026-25676**](https://github.com/Nexxus67/cve-2026-25676) | DLL search path hijacking (CWE-427) in the M-Track Duo HD 1.0.0 installer: research and PoC. *(Python)* |
+| [**cve-2010-1938**](https://github.com/Nexxus67/cve-2010-1938) | Test script for the OPIE off-by-one (CVE-2010-1938) affecting some FTP servers. *(Python)* |
+| [**chronopacket**](https://github.com/Nexxus67/chronopacket) | Deterministic pcap replay engine with BPF filtering, IP/MAC rewriting and JSON/CSV output, for IDS/IPS validation and labs. *(Go)* |
 | [**LabelLeak**](https://github.com/Nexxus67/LabelLeak) | DNS exfiltration research tool. *(Go)* |
-| [**wafprint**](https://github.com/Nexxus67/wafprint) | WAF fingerprinting. *(Python)* |
-| [**fasitou**](https://github.com/Nexxus67/fasitou) | Cyberpunk-themed donations site. *(Blazor WebAssembly)* |
-| [**enigmacrypt**](https://github.com/Nexxus67/enigmacrypt) | Enigma machine simulator with rotors, reflector and plugboard. *(C#)* |
+| [**PagefileParasites**](https://github.com/Nexxus67/PagefileParasites) | Fileless injection technique that runs a PE payload from a pagefile-backed memory section. *(PowerShell)* |
+| [**ninja_usb**](https://github.com/Nexxus67/ninja_usb) | Offensive security research on a modified USB charging device as an execution and persistence vector in Windows corporate networks. *(Rust)* |
+| [**fractal_art_generator**](https://github.com/Nexxus67/fractal_art_generator) | Mandelbrot, Julia and Burning Ship fractals that can hide encrypted messages in their colors. *(Python)* |
 
 ---
 
