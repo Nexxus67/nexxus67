@@ -15,7 +15,7 @@ Hey, welcome to my corner of the net 👋 I'm an ethical hacker and a programmer
 - 🔐 **Security research**: reproducing CVEs with minimal PoCs, fingerprinting WAFs, and studying network and memory-level techniques in lab environments.
 - 🌐 **Networking & DNS**: resolvers, DNS-over-TLS, and exfiltration research, mostly in Rust and Go.
 - 🛠️ **Developer tooling**: small CLI tools, plus experiments like [codebubble](https://github.com/Nexxus67/codebubble), which explains selected code in a comic speech bubble.
-- 🧩 **.NET & crypto toys**: an Enigma machine simulator, OSINT helpers, and a cyberpunk-themed Blazor site.
+- 🧩 **.NET & crypto toys**: an Enigma machine simulator, an OSINT library, and plagiarism detectors.
 
 > Everything here is for education, research, and authorized testing only.
 
