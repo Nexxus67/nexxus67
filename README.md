@@ -1,30 +1,66 @@
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=nexxus67)](https://github.com/stats-organization/github-stats-extended)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,100:ff00c8&height=140&section=header&text=NEXXUS67&fontColor=00fff0&fontSize=48&fontAlignY=40" width="100%" alt="NEXXUS67"/>
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FFF0&center=true&vCenter=true&width=520&lines=%3E+whoami+%3A+ethical+hacker+%26+programmer;%3E+building+offensive+%26+defensive+tooling;%3E+poking+at+DNS%2C+protocols+%26+memory;%3E+always+learning%2C+always+breaking+things+(legally))](https://github.com/Nexxus67)
+
+</div>
 
 ---
 
-### 👨‍💻: About Me :
+### `> about_me`
 
-I'm an ethical hacker and a programmer.
+Hey, welcome to my corner of the net 👋 I'm an ethical hacker and a programmer. I like understanding how things work by taking them apart, then building better ones.
+
+- 🔐 **Security research**: reproducing CVEs with minimal PoCs, fingerprinting WAFs, and studying network and memory-level techniques in lab environments.
+- 🌐 **Networking & DNS**: resolvers, DNS-over-TLS, and exfiltration research, mostly in Rust and Go.
+- 🛠️ **Developer tooling**: small CLI tools, plus experiments like [codebubble](https://github.com/Nexxus67/codebubble), which explains selected code in a comic speech bubble.
+- 🧩 **.NET & crypto toys**: an Enigma machine simulator, OSINT helpers, and a cyberpunk-themed Blazor site.
+
+> Everything here is for education, research, and authorized testing only.
 
 ---
 
-### :hammer_and_wrench: Languages and Tools :
+### `> featured_projects`
 
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/bash/bash-original.svg" title="Bash" **alt="Bash" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" title="LINUX" **alt="Linux" width="40" height="40"/>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" title="Docker" **alt="Docker" width="40" height="40"/>
-	  <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" title="CSharp" **alt="CSharp" width="40" height="40"/>
-	  <img src="https://github.com/devicons/devicon/blob/master/icons/rust/rust-original.svg" title="Rust" **alt="Rust" width="40" height="40"/>
-	   <img src="https://github.com/devicons/devicon/blob/master/icons/dot-net/dot-net-original.svg" title="DotNet" **alt="DotNet" width="40" height="40"/>
-	   <img src="https://github.com/devicons/devicon/blob/master/icons/kubernetes/kubernetes-original.svg" title="Kubernetes" **alt="Kubernetes" width="40" height="40"/>
-	   <img src="https://github.com/devicons/devicon/blob/master/icons/podman/podman-original.svg" title="Podman" **alt="Podman" width="40" height="40"/>
+| Project | What it is |
+|---|---|
+| [**codebubble**](https://github.com/Nexxus67/codebubble) | Select code in your IDE and a speech bubble explains it. *(Swift)* |
+| [**rust-dns-server**](https://github.com/Nexxus67/rust-dns-server) | DNS resolver with DNS-over-TLS support. *(Rust)* |
+| [**CVE-2026-123633-PoC**](https://github.com/Nexxus67/CVE-2026-123633-PoC) | Reproducible NGINX HTTP/2 use-after-free PoC, with ASan and patched-version regression tests. *(Python)* |
+| [**LabelLeak**](https://github.com/Nexxus67/LabelLeak) | DNS exfiltration research tool. *(Go)* |
+| [**wafprint**](https://github.com/Nexxus67/wafprint) | WAF fingerprinting. *(Python)* |
+| [**fasitou**](https://github.com/Nexxus67/fasitou) | Cyberpunk-themed donations site. *(Blazor WebAssembly)* |
+| [**enigmacrypt**](https://github.com/Nexxus67/enigmacrypt) | Enigma machine simulator with rotors, reflector and plugboard. *(C#)* |
 
+---
 
+### `> tech_stack`
 
-### :fire: My Stats :
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" title="Rust" alt="Rust" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" title="Go" alt="Go" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" title="C#" alt="C#" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" title=".NET" alt=".NET" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" title="Bash" alt="Bash" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" title="Kubernetes" alt="Kubernetes" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg" title="Podman" alt="Podman" width="40" height="40"/>
+</div>
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=nexxus67)](https://git.io/streak-stats)
+---
 
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=nexxus67&layout=compact)](https://github.com/stats-organization/github-stats-extended)
+### `> stats`
+
+<div align="center">
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=nexxus67&theme=synthwave&hide_border=true)](https://github.com/stats-organization/github-stats-extended)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=nexxus67&layout=compact&theme=synthwave&hide_border=true)](https://github.com/stats-organization/github-stats-extended)
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=nexxus67&theme=synthwave&hide_border=true)](https://git.io/streak-stats)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00c8,100:0d0221&height=100&section=footer" width="100%" alt=""/>
